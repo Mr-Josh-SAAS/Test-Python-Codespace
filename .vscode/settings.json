@@ -5,5 +5,22 @@
     "editor.acceptSuggestionOnCommitCharacter": false,
     "editor.inlineSuggest.edits.allowCodeShifting": "never",
     "editor.inlineSuggest.edits.renderSideBySide": "never",
-    "editor.inlineSuggest.enabled": false
+    "editor.inlineSuggest.enabled": false,
+    "files.exclude": {
+        "__pycache__": true,
+        "**/.*": true,
+        "requirements.txt": true
+    },
+    "chat.agent.maxRequests": 0,
+    "chat.agent.enabled": false,
+    "chat.agent.sandbox.network.allowNetwork": false,
+    "chat.agent.sandbox.allowUnsandboxedCommands": false,
+    "chat.agent.sandbox.mcpServers": false,
+    "chat.agent.sandbox.lspServers": false,
+    "chat.agent.sandbox.credentials.authenticategit": false,
+    "chat.agent.sandbox.credentials.authenticategh": false,
+    "chat.agent.sandbox.fileSystem.allowDevToolAccess": false,
+    "chat.agent.collapseCompletedResponses": false,
+    "chat.checkpoints.enabled": false,
+    "chat.editRequests": "none"
 }
